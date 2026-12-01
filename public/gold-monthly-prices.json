@@ -86,5 +86,13 @@
     "currency": "CAD",
     "provider": "monthly_run",
     "cached": false
+  },
+  "2026-12": {
+    "price": 166.194,
+    "price_oz": 5169.21,
+    "price_gram_24k": 166.194,
+    "currency": "CAD",
+    "provider": "monthly_run",
+    "cached": false
   }
 }
